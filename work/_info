@@ -1,0 +1,231 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/AKSHAY/Downloads/riscv_8_bit
+valu
+Z1 !s110 1787081547
+!i10b 1
+!s100 iX2=9:9L]l;<6f:VMF:^]2
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I_>S6Y463X:fiOe9fljoYa0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1787076413
+8rtl/alu.v
+Frtl/alu.v
+!i122 17
+L0 3 60
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1787081547.000000
+Z6 !s107 rtl/risc8_core.v|rtl/register_file.v|rtl/program_counter.v|rtl/instruction_register.v|rtl/instruction_memory.v|rtl/decoder.v|rtl/data_memory.v|rtl/control_unit.v|rtl/alu.v|
+Z7 !s90 -reportprogress|300|rtl/alu.v|rtl/control_unit.v|rtl/data_memory.v|rtl/decoder.v|rtl/instruction_memory.v|rtl/instruction_register.v|rtl/program_counter.v|rtl/register_file.v|rtl/risc8_core.v|
+!i113 1
+Z8 tCvgOpt 0
+vcontrol_unit
+R1
+!i10b 1
+!s100 zeb^RkoBo1bnMg`W_G0Nn0
+R2
+I@KN@VK0hhPn6S:a_nhR7h2
+R3
+R0
+w1787077490
+8rtl/control_unit.v
+Frtl/control_unit.v
+!i122 17
+L0 3 251
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vdata_memory
+R1
+!i10b 1
+!s100 EzVI5on00ojQo_SmJd]lL2
+R2
+I6eC:TYd[G__WRAe_R0dN^2
+R3
+R0
+w1787076415
+8rtl/data_memory.v
+Frtl/data_memory.v
+!i122 17
+L0 3 28
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vdecoder
+R1
+!i10b 1
+!s100 F]ch?cd43AK4YM>484DgH0
+R2
+I;6hfB1OiHOGN2DInZUJ[82
+R3
+R0
+w1787076912
+8rtl/decoder.v
+Frtl/decoder.v
+!i122 17
+L0 2 28
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vinstruction_memory
+R1
+!i10b 1
+!s100 YUVMo6JQ`Q^7IC9P89>?m1
+R2
+I:eEeF4c^f>VM;WAV<b>I20
+R3
+R0
+w1787076391
+8rtl/instruction_memory.v
+Frtl/instruction_memory.v
+!i122 17
+L0 3 17
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vinstruction_register
+R1
+!i10b 1
+!s100 X4o6gmFL7OaQJjSGF>RFT2
+R2
+IF>XUV5]WW:PeleNUKZUQ>0
+R3
+R0
+w1787076396
+8rtl/instruction_register.v
+Frtl/instruction_register.v
+!i122 17
+L0 2 16
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vprogram_counter
+R1
+!i10b 1
+!s100 V8KfbU7^eYeg2FSIMhO5@2
+R2
+IlQgmMkzIR1S2A]Q?fmJ>I1
+R3
+R0
+w1787076388
+8rtl/program_counter.v
+Frtl/program_counter.v
+!i122 17
+L0 3 19
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vregister_file
+R1
+!i10b 1
+!s100 @J73XGHoUlIkZ_2@Reg661
+R2
+IPX>JLB>JSD]oMG7k[KQTP3
+R3
+R0
+w1787076507
+8rtl/register_file.v
+Frtl/register_file.v
+!i122 17
+L0 3 32
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vrisc8_core
+R1
+!i10b 1
+!s100 dMCkC=N:_:m:B<b=D01AN0
+R2
+I>;[TUA7MTdgmDm[V8hUHJ2
+R3
+R0
+w1787077137
+8rtl/risc8_core.v
+Frtl/risc8_core.v
+!i122 17
+L0 4 209
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vrisc8_core_tb
+!s110 1787081558
+!i10b 1
+!s100 7PI<VzZfoY[@CzoUDdD;C0
+R2
+I47K^GGP4ni07dNo<WeSXf2
+R3
+R0
+w1787079930
+8tb/risc8_core_tb.v
+Ftb/risc8_core_tb.v
+!i122 18
+L0 5 739
+R4
+r1
+!s85 0
+31
+!s108 1787081558.000000
+!s107 tb/risc8_core_tb.v|
+!s90 -reportprogress|300|tb/risc8_core_tb.v|
+!i113 1
+R8

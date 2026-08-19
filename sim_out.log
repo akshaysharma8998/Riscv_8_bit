@@ -1,0 +1,127 @@
+Reading pref.tcl
+
+# 2020.1
+
+# vsim -c work.risc8_core_tb -do "run -all; quit -f" 
+# Start time: 23:57:05 on Aug 18,2026
+# Loading work.risc8_core_tb
+# Loading work.risc8_core
+# Loading work.program_counter
+# Loading work.instruction_memory
+# Loading work.instruction_register
+# Loading work.decoder
+# Loading work.register_file
+# Loading work.alu
+# Loading work.data_memory
+# Loading work.control_unit
+# run -all
+# 
+# ================================================================
+#    8-bit RISC Processor â?? Self-Checking Testbench
+#    20 Verification Scenarios
+# ================================================================
+# 
+# --- Test 1: Reset & Initial State ---
+#   [PASS] Reset R0: R0 = 0x00 (expected 0x00)
+#   [PASS] Reset R1: R1 = 0x00 (expected 0x00)
+#   [PASS] Reset R7: R7 = 0x00 (expected 0x00)
+#   [PASS] Reset zero flag: Zero flag = 0 (expected 0)
+#   [PASS] Reset carry flag: Carry flag = 0 (expected 0)
+# 
+# --- Test 2: MOVI (Load Immediate) ---
+#   [PASS] MOVI R1, 42: R1 = 0x2a (expected 0x2a)
+# 
+# --- Test 3: ADD (Register Addition) ---
+#   [PASS] R0 = 25: R0 = 0x19 (expected 0x19)
+#   [PASS] R1 = 30: R1 = 0x1e (expected 0x1e)
+#   [PASS] ADD R2 = R0+R1 = 55: R2 = 0x37 (expected 0x37)
+#   [PASS] ADD result nonzero: Zero flag = 0 (expected 0)
+#   [PASS] ADD no carry: Carry flag = 0 (expected 0)
+# 
+# --- Test 4: ADD with Carry Flag ---
+#   [PASS] ADD 150+150 overflow result: R3 = 0x2c (expected 0x2c)
+#   [PASS] ADD carry flag set: Carry flag = 1 (expected 1)
+# 
+# --- Test 5: SUB (Register Subtraction) ---
+#   [PASS] SUB R2 = R0-R1 = 30: R2 = 0x1e (expected 0x1e)
+#   [PASS] SUB result nonzero: Zero flag = 0 (expected 0)
+# 
+# --- Test 6: SUB Zero Flag (equal operands) ---
+#   [PASS] SUB R0-R1 = 0: R2 = 0x00 (expected 0x00)
+#   [PASS] SUB zero flag set: Zero flag = 1 (expected 1)
+# 
+# --- Test 7: AND (Bitwise AND) ---
+#   [PASS] AND 0x0F & 0x37 = 0x07: R2 = 0x07 (expected 0x07)
+#   [PASS] AND result nonzero: Zero flag = 0 (expected 0)
+# 
+# --- Test 8: OR (Bitwise OR) ---
+#   [PASS] OR 0x0F | 0x30 = 0x3F: R2 = 0x3f (expected 0x3f)
+# 
+# --- Test 9: XOR (Bitwise XOR, zero result) ---
+#   [PASS] XOR 42 ^ 42 = 0: R2 = 0x00 (expected 0x00)
+#   [PASS] XOR zero flag set: Zero flag = 1 (expected 1)
+# 
+# --- Test 10: NOT (Bitwise Complement) ---
+#   [PASS] NOT ~0x0F = 0xF0: R1 = 0xf0 (expected 0xf0)
+#   [PASS] NOT result nonzero: Zero flag = 0 (expected 0)
+# 
+# --- Test 11: MOV (Register Copy) ---
+#   [PASS] MOV source R0: R0 = 0x37 (expected 0x37)
+#   [PASS] MOV R1 = R0 = 55: R1 = 0x37 (expected 0x37)
+# 
+# --- Test 12: ADDI (Add Immediate) ---
+#   [PASS] ADDI R1 = R0+15 = 55: R1 = 0x37 (expected 0x37)
+#   [PASS] ADDI nonzero: Zero flag = 0 (expected 0)
+#   [PASS] ADDI no carry: Carry flag = 0 (expected 0)
+# 
+# --- Test 13: STORE (Write to Data Memory) ---
+#   [PASS] STORE R0 to DMEM[10]: DMEM[0x0a] = 0x37 (expected 0x37)
+# 
+# --- Test 14: LOAD (Read from Data Memory) ---
+#   [FAIL] LOAD R2 = DMEM[20] = 0x7E: R2 = 0x00 (expected 0x7e)
+# 
+# --- Test 15: STORE then LOAD (Round-Trip) ---
+#   [PASS] Round-trip DMEM[5]: DMEM[0x05] = 0x21 (expected 0x21)
+#   [FAIL] Round-trip LOAD R3 = 33: R3 = 0x00 (expected 0x21)
+# 
+# --- Test 16: JMP (Unconditional Jump) ---
+#   [PASS] 0 should stay 10 (skipped 99,88): R0 = 0x0a (expected 0x0a)
+#   [PASS] JMP: R1 set after jump target: R1 = 0x14 (expected 0x14)
+# 
+# --- Test 17: BEQ Taken (Zero flag = 1) ---
+#   [PASS]  taken: R3 should be 0 (skipped): R3 = 0x00 (expected 0x00)
+#   [PASS] BEQ taken: R4 = 50: R4 = 0x32 (expected 0x32)
+# 
+# --- Test 18: BEQ Not Taken (Zero flag = 0) ---
+#   [PASS] taken: R3 = 42 (sequential exec): R3 = 0x2a (expected 0x2a)
+#   [PASS] SUB result R2 = 5: R2 = 0x05 (expected 0x05)
+# 
+# --- Test 19: BNE Taken (Zero flag = 0) ---
+#   [PASS] BNE taken: R3 = 0 (skipped): R3 = 0x00 (expected 0x00)
+#   [PASS] BNE taken: R4 = 33: R4 = 0x21 (expected 0x21)
+# 
+# --- Test 20: NOP + HALT + Mixed Program ---
+#   [PASS] Mixed: R0 = 10: R0 = 0x0a (expected 0x0a)
+#   [PASS] Mixed: R1 = 20: R1 = 0x14 (expected 0x14)
+#   [PASS] Mixed: ADD R2 = 30: R2 = 0x1e (expected 0x1e)
+#   [PASS] Mixed: SUB R3 = 10: R3 = 0x0a (expected 0x0a)
+#   [PASS] Mixed: AND R4 = 30&10 = 10: R4 = 0x0a (expected 0x0a)
+#   [PASS] Mixed: DMEM[8] = 30: DMEM[0x08] = 0x1e (expected 0x1e)
+#   [FAIL] Mixed: LOAD R6 = 30: R6 = 0x00 (expected 0x1e)
+#   [FAIL] Mixed: ADDI R7 = 35: R7 = 0x05 (expected 0x23)
+#   [PASS] Mixed: HALT asserted: halt_out = 1 (expected 1)
+# 
+# ================================================================
+#    TESTBENCH SUMMARY
+# ================================================================
+#    Total Tests  : 50
+#    Passed       : 46
+#    Failed       : 4
+#    Result       : SOME TESTS FAILED
+# ================================================================
+# 
+# >>> SIMULATION RESULT: FAIL <<<
+# ** Note: $finish    : tb/risc8_core_tb.v(728)
+#    Time: 4175 ns  Iteration: 1  Instance: /risc8_core_tb
+# End time: 23:57:05 on Aug 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

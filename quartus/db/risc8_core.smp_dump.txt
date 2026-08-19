@@ -1,0 +1,12 @@
+
+State Machine - |risc8_core|control_unit:u_ctrl|state
+Name state.S_BRANCH state.S_WRITEBACK state.S_MEM_WRITE state.S_MEM_READ state.S_EXECUTE state.S_DECODE state.S_FETCH state.S_RESET state.S_HALT 
+state.S_RESET 0 0 0 0 0 0 0 0 0 
+state.S_FETCH 0 0 0 0 0 0 1 1 0 
+state.S_DECODE 0 0 0 0 0 1 0 1 0 
+state.S_EXECUTE 0 0 0 0 1 0 0 1 0 
+state.S_MEM_READ 0 0 0 1 0 0 0 1 0 
+state.S_MEM_WRITE 0 0 1 0 0 0 0 1 0 
+state.S_WRITEBACK 0 1 0 0 0 0 0 1 0 
+state.S_BRANCH 1 0 0 0 0 0 0 1 0 
+state.S_HALT 0 0 0 0 0 0 0 1 1 
