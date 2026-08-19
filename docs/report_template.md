@@ -1,12 +1,8 @@
 # Design and Verification of an 8-bit RISC Processor Core Using Verilog HDL
 
-**Course**: *(insert course name)*
-**Student Name**: *(insert name)*
-**Roll Number**: *(insert roll number)*
-**Instructor**: *(insert instructor name)*
-**Date**: *(insert date)*
 
----
+**Student Name**: *(Akshay Sharma)*
+
 
 ## Abstract
 
